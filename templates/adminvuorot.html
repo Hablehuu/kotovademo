@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="fi" xmlns="http://www.w3.org/1999/xhtml" xml:lang="fi">
+<head>
+<meta charset="utf-8"/>
+<link rel="StyleSheet" href="static/tyylit.css" type="text/css" />
+<title>Kotova demo admin keikan lisäys</title>
+</head>
+<body>
+<header id="yla">
+<ul class ="yla">
+
+<li>ADMIN</li>
+
+<li> <a href= "./vuorot">vuorot</a></li>
+
+
+<li><a href= "./logout"> kirjaudu ulos</a></li>
+</ul>
+</header>
+<h1>uusi keikka</h1>
+<p>{{virhe}}</p>
+<div class="form-container">
+<form class="" method = "POST">
+    <label for="asiakas">asiakas</label>
+    <input type="text" id="asiakas" name="asiakas" value=""/> <br><br>
+
+    <label for="osoite">osoite</label>
+    <input type="text" id="osoite" name="osoite" value=""/><br><br>
+
+    <label for="päivä">päivä</label>
+    <input type="date" id="päivä" name="päivä" /><br><br>
+
+    <label for="päivä">alkuaika</label>
+    <input type="time" id="aika" name="alkuaika" /><br><br>
+
+    <label for="siivooja">siivooja</label>
+    <select name="siivooja" id="siivooja">
+        {%for siivooja in siivoojat%}
+        <option value="{{siivooja}}">{{siivooja}}</option>
+        {%endfor%}
+    </select>
+
+    <input type="submit" value="tallenna">
+</form>
+</div>
+</body>

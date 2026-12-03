@@ -1,0 +1,67 @@
+ul.yla{
+    padding-left: 0;
+    margin-left: 1.5em;
+    
+    }
+    
+li{
+    margin-right: 15px;
+
+
+}    
+    #yla{
+        
+        padding: 0.3em;
+        background-color: #BEBCD2;
+    }
+    
+    
+    #yla ul{
+        margin: 1em;
+        color: black;
+        
+        margin: 0;
+        padding-right: 15px;
+    }
+    
+    #yla ul li{
+        /*list-style-type: none; */
+        display: inline; 
+    }
+
+.form-body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.form-container {
+    width: 350px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    border-style: groove;
+    padding: 20px;
+    border-radius: 15px;
+}
+
+#taulukko{
+	
+	display: inline-block;
+    text-align: center;
+	margin: 0;
+	padding: 0;
+}
+
+th, td{
+	border: dashed silver;
+	border-collapse: collapse;
+	padding: 0.5em;
+	text-align: center;
+	border-width: 2px;
+}
